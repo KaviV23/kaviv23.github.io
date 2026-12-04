@@ -45,4 +45,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
         with:
-          path: ./dist
+          artifact_name: ./dist
